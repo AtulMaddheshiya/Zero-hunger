@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Donate Food</title>
+    <link rel="stylesheet" href="css/donate.css">
+</head>
+<body>
+
+<nav>
+    <h2>Zero Hunger</h2>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+    </ul>
+</nav>
+
+<div class="donate-container">
+
+    <!-- Left Side Image -->
+    <div class="donate-image">
+        <img src="image/donate.png" alt="Donate Food">
+    </div>
+
+    <!-- Right Side Form -->
+    <div class="form-box">
+        <h2>Donate Food</h2>
+
+        <input type="text" id="food" placeholder="Food Type">
+        <input type="number" id="qty" placeholder="Quantity">
+        <input type="text" id="location" placeholder="Location">
+
+        <button onclick="donate()">Submit Donation</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

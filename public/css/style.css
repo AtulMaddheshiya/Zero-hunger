@@ -1,0 +1,178 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #e8f5e9, #ffffff);
+    overflow-x: hidden;
+}
+
+/* 🔹 Navbar */
+nav {
+    background: linear-gradient(90deg, #1b5e20, #2e7d32);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: slideDown 1s ease;
+}
+
+nav h2 {
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* Underline hover animation */
+nav a::after {
+    content: "";
+    width: 0%;
+    height: 2px;
+    background: #a5d6a7;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    transition: 0.4s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* 🔹 Container */
+.container {
+    text-align: center;
+    padding: 50px 20px;
+    animation: fadeIn 2s ease;
+}
+
+/* Heading animation */
+.container h1 {
+    font-size: 40px;
+    color: #1b5e20;
+    animation: textGlow 2s infinite alternate;
+}
+
+/* Paragraph */
+.container p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #555;
+}
+
+/* 🔹 Image */
+.home-img {
+    width: 60%;
+    margin-top: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    animation: float 4s ease-in-out infinite;
+    transition: 0.4s;
+}
+
+/* Hover zoom */
+.home-img:hover {
+    transform: scale(1.05);
+}
+
+/* 🔹 Footer */
+footer {
+    background: linear-gradient(135deg, #1b5e20, #2e7d32);
+    color: white;
+    padding: 30px 0;
+    margin-top: 50px;
+    animation: fadeIn 2s ease;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.footer-section {
+    width: 250px;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+/* Hover lift */
+.footer-section:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+.footer-section h3 {
+    margin-bottom: 10px;
+    color: #a5d6a7;
+}
+
+/* Footer bottom */
+.footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 10px;
+    font-size: 14px;
+}
+
+/* 🔥 Animations */
+
+/* Navbar slide */
+@keyframes slideDown {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Fade */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Floating image */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Text glow */
+@keyframes textGlow {
+    from {
+        text-shadow: 0 0 5px #81c784;
+    }
+    to {
+        text-shadow: 0 0 20px #2e7d32;
+    }
+}
